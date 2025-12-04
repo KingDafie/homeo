@@ -1,0 +1,256 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box !important;
+}
+
+/* Base: 1rem = 10px */
+html {
+  font-size: 62.5%;
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  /* ===========================
+    GLOBAL
+=========================== */
+
+  :root {
+    --primary: #2b59ff;
+    --dark: #111;
+    --light: #fff;
+    --gray: #f5f5f5;
+  }
+
+  html {
+    font-size: 62.5%;
+  }
+
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    font-size: 1.6rem;
+    color: var(--dark);
+  }
+
+  /* ===========================
+    CONTAINER UTILITY
+=========================== */
+
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  /* ===========================
+    STICKY HEADER
+=========================== */
+
+  .header {
+    background: var(--light);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  }
+
+  .header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.2rem 0;
+  }
+
+  /* ===========================
+    LOGO
+=========================== */
+
+  .header-logo a {
+    font-size: 2.6rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--dark);
+  }
+
+  .header-logo .highlight {
+    color: var(--primary);
+  }
+
+  /* ===========================
+    NAVIGATION (DESKTOP)
+=========================== */
+
+  .main-nav {
+    display: flex;
+  }
+
+  .nav-list {
+    list-style: none;
+    display: flex;
+    gap: 3rem;
+    padding: 0;
+    margin: 0;
+  }
+
+  .nav-list a {
+    text-decoration: none;
+    color: var(--dark);
+    font-size: 1.6rem;
+    font-weight: 500;
+  }
+
+  .nav-list a:hover {
+    color: var(--primary);
+  }
+
+  /* ===========================
+    ACTION BUTTONS
+=========================== */
+
+  .header-actions {
+    display: flex;
+    gap: 2rem;
+  }
+
+  .header-actions a {
+    text-decoration: none;
+    font-size: 1.6rem;
+    color: var(--dark);
+  }
+
+  .signup-btn {
+    background: var(--primary);
+    padding: 0.8rem 1.8rem;
+    border-radius: 0.6rem;
+    color: #fff !important;
+    font-weight: bold;
+  }
+
+  /* ===========================
+    MOBILE MENU
+=========================== */
+
+  .menu-checkbox {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: none;
+    font-size: 3rem;
+    cursor: pointer;
+  }
+
+  /* Slide-out panel */
+  .mobile-menu {
+    position: fixed;
+    background: var(--light);
+    top: 0;
+    right: -260px;
+    width: 260px;
+    height: 100%;
+    padding: 4rem 2rem;
+    transition: 0.3s ease;
+    box-shadow: -3px 0 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .mobile-menu ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 4rem;
+  }
+
+  .mobile-menu li {
+    margin-bottom: 2rem;
+  }
+
+  .mobile-menu a {
+    font-size: 1.8rem;
+    text-decoration: none;
+    color: var(--dark);
+  }
+
+  /* When menu is checked → show mobile slide-out */
+  .menu-checkbox:checked ~ .mobile-menu {
+    right: 0;
+  }
+
+  /* ===========================
+    MOBILE RESPONSIVE
+=========================== */
+
+  @media (max-width: 900px) {
+    .main-nav,
+    .header-actions {
+      display: none;
+    }
+
+    .menu-toggle {
+      display: block;
+    }
+  }
+
+  /* ===========================
+    HERO SECTION
+=========================== */
+
+  .hero {
+    padding: 8rem 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+      url("hero.jpg") center/cover no-repeat;
+    color: white;
+    text-align: center;
+  }
+
+  .hero-content {
+    max-width: 700px;
+    margin: auto;
+  }
+
+  .hero h1 {
+    font-size: 4rem;
+    margin-bottom: 1.6rem;
+    font-weight: 700;
+  }
+
+  .hero p {
+    font-size: 1.8rem;
+    margin-bottom: 3rem;
+    opacity: 0.9;
+  }
+
+  .hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .hero-btn {
+    padding: 1.2rem 2.6rem;
+    border-radius: 0.8rem;
+    font-size: 1.8rem;
+    text-decoration: none;
+  }
+
+  .primary {
+    background: var(--primary);
+    color: white;
+  }
+
+  .secondary {
+    background: white;
+    color: var(--dark);
+  }
+
+  html {
+    font-size: 68.75%; /* 11px */
+  }
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+  html {
+    font-size: 75%; /* 12px */
+  }
+}
